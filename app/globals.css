@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply antialiased;
+  }
+}
+
+@layer utilities {
+  .shadow-aura {
+    box-shadow: 0 0 60px rgba(30, 58, 138, 0.5), 0 0 120px rgba(236, 72, 153, 0.2);
+  }
+
+  .text-glow {
+    text-shadow: 0 0 10px rgba(236, 72, 153, 0.5);
+  }
+
+  .border-glow {
+    border-color: rgba(236, 72, 153, 0.6);
+    box-shadow: 0 0 15px rgba(236, 72, 153, 0.3);
+  }
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0e1a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #2563eb, #ec4899);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #3b82f6, #f472b6);
+}
